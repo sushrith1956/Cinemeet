@@ -1,0 +1,8 @@
+{
+  "name": "Filmmakers' Hub",
+  "description": "A professional Discord-like communication and collaboration app for filmmakers, editors, and content creators, featuring AI film enhancement tools.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
